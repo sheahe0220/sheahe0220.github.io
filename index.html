@@ -8,28 +8,34 @@
 :root{--bg:#f6f7f9;--card:#fff;--ink:#16191f;--muted:#5b6270;--line:#d9dde4;--accent:#f06a1d;--navy:#22406e}
 @media (prefers-color-scheme:dark){:root{--bg:#15171b;--card:#1f2228;--ink:#eceef2;--muted:#a3a9b5;--line:#343943;--accent:#ff8a3d;--navy:#8fb3ff}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:16px;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:16px;line-height:1.75}
 main{max-width:480px;margin:0 auto;padding:40px 16px}
-h1{font-size:24px;margin:0 0 6px}
+h1{font-size:24px;margin:0 0 14px}
 p{color:var(--muted);margin:0 0 22px}
+p.key,p.tip{margin-bottom:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tip{background:#302008;border-left-color:#ffca16}}:root[data-theme="dark"] .tip{background:#302008;border-left-color:#ffca16}p.key{margin-bottom:18px}
 a.pick{display:block;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px 18px;margin:0 0 14px;color:var(--ink);text-decoration:none}
 a.pick b{display:block;font-size:20px}
 a.pick span{color:var(--muted);font-size:15px}
 a.pick.opic{border-color:var(--accent)}
 a.pick.toeic{border-color:var(--navy)}
 a.cal{display:block;text-align:center;color:var(--muted);font-size:15px;text-decoration:none;border:1px dashed var(--line);border-radius:12px;padding:10px;margin:0 0 14px}
-label{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:15px;margin-top:8px}
+label{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:15px;margin:10px 0 0}
+/* readability pass 2026-11-29 (영어4): key line on top, how-to at the bottom, same box spec as the study sites */
+.key{background:color-mix(in srgb,var(--navy) 12%,var(--card));border-left:4px solid var(--navy);border-radius:10px;padding:10px 14px;margin:0 0 18px;font-size:16px;font-weight:600;color:var(--ink)}
+.tip{background:#fff7c2;border-left:4px solid #ab6400;border-radius:10px;padding:10px 14px;margin:18px 0 0;font-size:15px;line-height:1.65;color:var(--ink)}
 input{width:20px;height:20px}
 </style>
 </head>
 <body>
 <main>
 <h1>영어 훈련소</h1>
-<p>공부할 것을 고르세요. '다음부터 바로 열기' 를 켜 두면 이 주소로 들어올 때 고른 곳이 바로 열립니다. 다시 고르려면 주소 끝에 ?pick 을 붙이세요.</p>
+<p class="key">공부할 것을 고르세요.</p>
 <a class="pick opic" href="https://sheahe0220.github.io/opic/" data-k="opic"><b>오픽 OPIc</b><span>말하기 · 당일 보기 · 실전 모의고사</span></a>
 <a class="pick toeic" href="https://sheahe0220.github.io/toeic800/" data-k="toeic"><b>토익 TOEIC</b><span>단어 · 문제 풀이</span></a>
 <a class="cal" href="calendar.html">시험 일정 · D-day 보기</a>
 <label><input type="checkbox" id="rem" checked> 다음부터 바로 열기</label>
+<p class="tip">'다음부터 바로 열기' 를 켜 두면 이 주소로 들어올 때 고른 곳이 바로 열립니다. 다시 고르려면 주소 끝에 ?pick 을 붙이세요.</p>
 </main>
 <script>
 (function(){

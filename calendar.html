@@ -20,7 +20,7 @@
 :root[data-theme="dark"]{--bg:#15171b;--card:#1f2228;--ink:#eceef2;--muted:#a3a9b5;--line:#343943;--accent:#ff8a3d;--navy:#8fb3ff;
   --exam:#c4a1ff;--exam-bg:#2e2447;--due:#ff7b72;--due-bg:#3f1c1a;--res:#5fd6e6;--res-bg:#123238;--avail:#5fcf7a;--etc:#a3a9b5;--etc-bg:#2a2e36;--sel:#2b2420;--sun:#d68a9a;--sat:#8fa6c9}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:16px;line-height:1.45}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;font-size:16px;line-height:1.65}
 main{max-width:860px;margin:0 auto;padding:16px 16px 48px}
 header{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
 h1{font-size:22px;margin:0}
@@ -51,10 +51,10 @@ h1{font-size:22px;margin:0}
 .more{font-size:10.5px;color:var(--muted);padding-left:3px}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);padding:8px 4px 2px}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;vertical-align:-1px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px}
-h2{font-size:16px;margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 16px}
+h2{font-size:17px;margin:0 0 10px}
 ul.list{list-style:none;margin:0;padding:0}
-ul.list li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+ul.list li{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
 ul.list li:first-child{border-top:0}
 .dd{min-width:54px;text-align:center;font-weight:700;font-size:13.5px;border-radius:8px;padding:3px 4px}
 .k-exam>.dd{background:var(--exam-bg);color:var(--exam)}.k-due>.dd{background:var(--due-bg);color:var(--due)}.k-res>.dd{background:var(--res-bg);color:var(--res)}.k-etc>.dd{background:var(--etc-bg);color:var(--etc)}.k-avail>.dd{background:var(--etc-bg);color:var(--avail)}
@@ -69,7 +69,10 @@ form .full{grid-column:1/-1}
 input,select,button.add{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 8px;min-height:40px;width:100%;min-width:0}
 button.add{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700;cursor:pointer}
 button.del{font:inherit;font-size:13px;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;padding:3px 8px;cursor:pointer}
-.note{color:var(--muted);font-size:12.5px;margin:6px 0 0}
+.note{color:var(--muted);font-size:13.5px;margin:8px 0 0;line-height:1.6}
+/* readability pass 2026-11-29 (영어4): notes at the bottom of a card in a tip box, same spec as the study sites */
+.tip{background:#fff7c2;border-left:4px solid #ab6400;border-radius:10px;padding:10px 14px;margin:14px 0 0;font-size:14.5px;line-height:1.65;color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tip{background:#302008;border-left-color:#ffca16}}:root[data-theme="dark"] .tip{background:#302008;border-left-color:#ffca16}
 @media (min-width:700px){.day{min-height:84px;padding:4px}.lb{font-size:12px}.day .n{font-size:14px}}
 </style>
 </head>
@@ -85,7 +88,7 @@ button.del{font:inherit;font-size:13px;border:1px solid var(--line);background:t
     <div class="legend"><span><i style="background:var(--exam)"></i>시험</span><span><i style="background:var(--due)"></i>접수 마감</span><span><i style="background:var(--res)"></i>성적 발표</span><span><i style="background:var(--avail);border-radius:50%"></i>오픽 응시 가능일</span><span><b>굵은 칸</b> 내 시험 · 결과</span></div>
   </section>
   <section class="card"><h2 id="dtitle"></h2><ul class="list" id="dayList"></ul></section>
-  <section class="card"><h2>다가오는 일정</h2><ul class="list" id="up"></ul><p class="note" id="src"></p></section>
+  <section class="card"><h2>다가오는 일정</h2><ul class="list" id="up"></ul><p class="tip" id="src"></p></section>
   <section class="card"><details><summary>내 일정 추가</summary>
     <form id="add">
       <input type="date" id="fDate" required aria-label="날짜">
@@ -95,7 +98,7 @@ button.del{font:inherit;font-size:13px;border:1px solid var(--line);background:t
       <button class="add" type="submit">추가</button>
     </form>
     <ul class="list" id="mine" style="margin-top:8px"></ul>
-    <p class="note">내 일정은 이 기기 브라우저에만 저장됩니다.</p></details></section>
+    <p class="tip">내 일정은 이 기기 브라우저에만 저장됩니다.</p></details></section>
 </main>
 <script>
 (function(){
