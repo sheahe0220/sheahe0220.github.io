@@ -1,0 +1,810 @@
+[
+ {
+  "exam": "OPIc",
+  "kind": "내 시험",
+  "date": "2026-11-26",
+  "time": null,
+  "title": "OPIc 응시(수원)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202611"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "내 시험",
+  "date": "2026-11-29",
+  "time": "09:20",
+  "title": "TOEIC 584회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2026-11-30",
+  "time": "10:00",
+  "title": "TOEIC 585회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "내 결과",
+  "date": "2026-12-01",
+  "time": "13:00",
+  "title": "OPIc 성적 발표(13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202611"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "내 결과",
+  "date": "2026-12-08",
+  "time": "12:00",
+  "title": "TOEIC 584회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2026-12-10",
+  "time": "13:00",
+  "title": "TOEIC 585회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2026-12-13",
+  "time": "09:20",
+  "title": "TOEIC 585회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2026-12-14",
+  "time": "10:00",
+  "title": "TOEIC 586회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-22",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-20, 발표 12-27 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2026-12-22",
+  "time": "12:00",
+  "title": "TOEIC 585회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-23",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-21, 발표 12-28 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2026-12-23",
+  "time": "13:00",
+  "title": "TOEIC 586회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-24",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-22, 발표 12-29 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-26",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-24, 발표 12-31 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-27",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-25, 발표 12-30 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2026-12-27",
+  "time": "09:20",
+  "title": "TOEIC 586회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-28",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-26, 발표 01-02 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-29",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-27, 발표 01-03 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2026-12-30",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-28, 발표 01-04 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202612"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-02",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 12-31, 발표 01-07 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-03",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-01, 발표 01-08 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-04",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-02, 발표 01-09 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-01-04",
+  "time": "10:00",
+  "title": "TOEIC 587회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-05",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-03, 발표 01-10 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-06",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-04, 발표 01-11 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-01-06",
+  "time": "12:00",
+  "title": "TOEIC 586회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-07",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-05, 발표 01-12 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-08",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-06, 발표 01-13 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-09",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-07, 발표 01-14 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-10",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-08, 발표 01-15 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-11",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-09, 발표 01-16 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-12",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-10, 발표 01-17 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-13",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-11, 발표 01-18 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-01-13",
+  "time": "13:00",
+  "title": "TOEIC 587회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-14",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-12, 발표 01-19 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-15",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-13, 발표 01-20 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-16",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-14, 발표 01-21 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-01-16",
+  "time": "09:20",
+  "title": "TOEIC 587회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-18",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-16, 발표 01-23 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-01-18",
+  "time": "10:00",
+  "title": "TOEIC 588회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-19",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-17, 발표 01-24 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-20",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-18, 발표 01-25 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-21",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-19, 발표 01-26 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-22",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-20, 발표 01-27 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-23",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-21, 발표 01-28 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-24",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-22, 발표 01-29 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-25",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-23, 발표 01-30 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-26",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-24, 발표 01-31 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-01-26",
+  "time": "12:00",
+  "title": "TOEIC 587회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-27",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-25, 발표 02-01 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-28",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-26, 발표 02-02 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-01-28",
+  "time": "13:00",
+  "title": "TOEIC 588회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-29",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-27, 발표 02-03 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-30",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-28, 발표 02-04 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "OPIc",
+  "kind": "시험",
+  "date": "2027-01-31",
+  "time": null,
+  "title": "OPIc 시험 가능일(신청 마감 01-29, 발표 02-05 13:00 이후)",
+  "src": "https://www.opic.co.kr/opics/servlet/controller.opic.site.receipt.AnnualScheduleServlet?p_process=select-new-ajax-list&p_totalMonth=202701"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-01-31",
+  "time": "09:20",
+  "title": "TOEIC 588회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-02-01",
+  "time": "10:00",
+  "title": "TOEIC 589회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-02-08",
+  "time": "10:00",
+  "title": "TOEIC 590회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-02-09",
+  "time": "12:00",
+  "title": "TOEIC 588회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-02-11",
+  "time": "13:00",
+  "title": "TOEIC 589회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-02-14",
+  "time": "09:20",
+  "title": "TOEIC 589회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-02-15",
+  "time": "10:00",
+  "title": "TOEIC 591회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-02-18",
+  "time": "13:00",
+  "title": "TOEIC 590회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-02-21",
+  "time": "09:20",
+  "title": "TOEIC 590회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-02-25",
+  "time": "12:00",
+  "title": "TOEIC 589회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-02-25",
+  "time": "13:00",
+  "title": "TOEIC 591회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-02-28",
+  "time": "09:20",
+  "title": "TOEIC 591회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-03-01",
+  "time": "10:00",
+  "title": "TOEIC 592회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-03-02",
+  "time": "12:00",
+  "title": "TOEIC 590회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-03-09",
+  "time": "12:00",
+  "title": "TOEIC 591회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-03-11",
+  "time": "13:00",
+  "title": "TOEIC 592회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-03-14",
+  "time": "09:20",
+  "title": "TOEIC 592회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-03-15",
+  "time": "10:00",
+  "title": "TOEIC 593회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-03-23",
+  "time": "12:00",
+  "title": "TOEIC 592회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-03-25",
+  "time": "13:00",
+  "title": "TOEIC 593회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-03-28",
+  "time": "09:20",
+  "title": "TOEIC 593회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-03-29",
+  "time": "10:00",
+  "title": "TOEIC 594회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-04-06",
+  "time": "12:00",
+  "title": "TOEIC 593회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-04-08",
+  "time": "13:00",
+  "title": "TOEIC 594회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-04-11",
+  "time": "09:20",
+  "title": "TOEIC 594회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-04-12",
+  "time": "10:00",
+  "title": "TOEIC 595회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-04-20",
+  "time": "12:00",
+  "title": "TOEIC 594회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-04-22",
+  "time": "13:00",
+  "title": "TOEIC 595회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-04-25",
+  "time": "09:20",
+  "title": "TOEIC 595회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-04-26",
+  "time": "10:00",
+  "title": "TOEIC 596회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-05-04",
+  "time": "12:00",
+  "title": "TOEIC 595회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-05-06",
+  "time": "13:00",
+  "title": "TOEIC 596회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-05-09",
+  "time": "09:20",
+  "title": "TOEIC 596회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-05-17",
+  "time": "10:00",
+  "title": "TOEIC 597회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-05-18",
+  "time": "12:00",
+  "title": "TOEIC 596회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-05-27",
+  "time": "13:00",
+  "title": "TOEIC 597회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-05-30",
+  "time": "09:20",
+  "title": "TOEIC 597회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-05-31",
+  "time": "10:00",
+  "title": "TOEIC 598회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-06-08",
+  "time": "12:00",
+  "title": "TOEIC 597회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-06-09",
+  "time": "13:00",
+  "title": "TOEIC 598회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-06-12",
+  "time": "09:20",
+  "title": "TOEIC 598회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "접수마감",
+  "date": "2027-06-14",
+  "time": "10:00",
+  "title": "TOEIC 599회 정기 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-06-22",
+  "time": "12:00",
+  "title": "TOEIC 598회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "추가접수마감",
+  "date": "2027-06-24",
+  "time": "13:00",
+  "title": "TOEIC 599회 특별추가 접수 마감",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "시험",
+  "date": "2027-06-27",
+  "time": "09:20",
+  "title": "TOEIC 599회 시험(09:20 입실)",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ },
+ {
+  "exam": "TOEIC",
+  "kind": "성적발표",
+  "date": "2027-07-06",
+  "time": "12:00",
+  "title": "TOEIC 599회 성적 발표",
+  "src": "https://exam.toeic.co.kr/receipt/examSchList.php"
+ }
+]

@@ -17,6 +17,7 @@ a.pick b{display:block;font-size:20px}
 a.pick span{color:var(--muted);font-size:15px}
 a.pick.opic{border-color:var(--accent)}
 a.pick.toeic{border-color:var(--navy)}
+a.cal{display:block;text-align:center;color:var(--muted);font-size:15px;text-decoration:none;border:1px dashed var(--line);border-radius:12px;padding:10px;margin:0 0 14px}
 label{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:15px;margin-top:8px}
 input{width:20px;height:20px}
 </style>
@@ -27,6 +28,7 @@ input{width:20px;height:20px}
 <p>공부할 것을 고르세요. '다음부터 바로 열기' 를 켜 두면 이 주소로 들어올 때 고른 곳이 바로 열립니다. 다시 고르려면 주소 끝에 ?pick 을 붙이세요.</p>
 <a class="pick opic" href="https://sheahe0220.github.io/opic/" data-k="opic"><b>오픽 OPIc</b><span>말하기 · 당일 보기 · 실전 모의고사</span></a>
 <a class="pick toeic" href="https://sheahe0220.github.io/toeic800/" data-k="toeic"><b>토익 TOEIC</b><span>단어 · 문제 풀이</span></a>
+<a class="cal" href="calendar.html">시험 일정 · D-day 보기</a>
 <label><input type="checkbox" id="rem" checked> 다음부터 바로 열기</label>
 </main>
 <script>
